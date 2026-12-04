@@ -74,16 +74,15 @@
   <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=keerthiiii2007&layout=compact&theme=tokyonight&hide_border=true" />
 </p>
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/keerthiiii2007/keerthiiii2007/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake" />
-</p>
 
 ## 🔥 My Contribution Streak
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=keerthiiii2007&theme=tokyonight&hide_border=true" />
 </p>
-
+<p align="center">
+  <img src="https://raw.githubusercontent.com/keerthiiii2007/keerthiiii2007/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake" />
+</p>
 ---
 
 <p align="center">
