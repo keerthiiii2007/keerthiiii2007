@@ -24,9 +24,21 @@
 
 ## 🛠️ Tech Stack
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=python,html,css,js,java,mysql,git,github,vscode" />
+
+<h2 align="center">⚡ Technologies & Tools</h2>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,java,html,css,js,mysql,git,github,vscode&theme=dark" />
 </p>
+
+<h3 align="center">🌱 Currently Exploring</h3>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Artificial%20Intelligence-Learning-purple?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Machine%20Learning-Learning-blue?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Python-Improving-yellow?style=for-the-badge&logo=python" />
+</p>
+
 
 ## 🚀 Featured Projects
 
