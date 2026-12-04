@@ -61,6 +61,10 @@
   Thanks for visiting my profile! 💜
 </p>
 
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=keerthiiii2007&label=Profile%20Views&color=blueviolet&style=for-the-badge" />
+</p>
+
 ---
 
 ## 📊 My GitHub Dashboard
