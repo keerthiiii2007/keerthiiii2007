@@ -1,4 +1,8 @@
 
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6C63FF,50:A78BFA,100:EC4899&height=200&section=header&text=Keerthana&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Aspiring%20Developer%20%7C%20AIML%20Student&descAlignY=55&descSize=18" width="100%" />
+</p>
+
 <h1 align="center">Hey there, I'm Keerthana! 👋</h1>
 
 <h3 align="center">✨ B.Tech AIML Student | Aspiring Developer | Tech Explorer ✨</h3>
