@@ -80,6 +80,7 @@
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=keerthiiii2007&theme=tokyonight&hide_border=true" />
 </p>
+<h2 align="center">🐍 My Contribution Snake</h2>
 <p align="center">
   <img src="https://raw.githubusercontent.com/keerthiiii2007/keerthiiii2007/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake" />
 </p>
